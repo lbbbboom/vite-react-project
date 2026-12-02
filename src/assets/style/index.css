@@ -1,0 +1,30 @@
+:root {
+  color: #182d29;
+  background: #f4f6f4;
+  font-family: "Segoe UI", "Microsoft YaHei", sans-serif;
+  line-height: 1.5;
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  box-sizing: border-box;
+  max-width: 43rem;
+  margin: clamp(1rem, 8vh, 5rem) auto;
+  padding: clamp(1.4rem, 5vw, 3rem);
+  background: white;
+  border: 1px solid #dbe3df;
+  border-radius: 14px;
+}
+
+h1 { margin: 0 0 1.75rem; font-size: clamp(1.55rem, 4vw, 2rem); }
+.connection-details, .actions { display: flex; flex-wrap: wrap; gap: 1rem 3rem; }
+.connection-details { margin: 0 0 1.5rem; }
+.connection-details dt, label { font-size: .875rem; color: #4f605b; }
+.connection-details dd { margin: .2rem 0 0; font-weight: 600; }
+.status { margin-bottom: 1.25rem; }
+form { display: grid; gap: .65rem; justify-items: start; }
+form input { max-width: 22rem; }
+@media (max-width: 45rem) { main { margin-inline: 1rem; } }
